@@ -8,3 +8,4 @@ https://github.com/avsroses/Masterclass1_Arduino-and-Bluetooth.git
 https://github.com/avsroses/Masterclass2_Websockets.git
 
 ## Masterclass 3:
+https://github.com/avsroses/Masterclass3_H-Bridge.git
