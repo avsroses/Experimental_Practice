@@ -2,7 +2,7 @@
 Experimental work from masterclasses throughout BSc3a
 
 ## Masterclass 1: Arduino and Bluetooth
-https://:.com/avsroses/Masterclass1_Arduino-and-Bluetooth.git
+https://github.com/avsroses/Masterclass1_Arduino-and-Bluetooth
 
 ## Masterclass 2: Web sockets
 https://github.com/avsroses/Masterclass2_Websockets.git
